@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Instagram PT 56 Avalos</title>
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.2/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+  <link href="styles.css" rel="stylesheet">
+</head>
+<body>
+  <!-- Header -->
+  <header class="instagram-header">
+    <div class="container-fluid">
+      <div class="row align-items-center">
+        <div class="col-6">
+          <a href="#" class="instagram-logo">
+            <i class="fab fa-instagram me-2"></i>Instagram
+          </a>
+        </div>
+        <div class="col-6 text-end">
+          <button class="btn btn-create-post me-2" data-bs-toggle="modal" data-bs-target="#createPostModal">
+            Create a new post
+          </button>
+          <div class="dropdown d-inline-block">
+            <button class="btn btn-secondary dropdown-toggle" type="button" data-bs-toggle="dropdown">
+              <i class="fas fa-cog"></i>
+            </button>
+            <ul class="dropdown-menu dropdown-menu-end">
+              <li><a class="dropdown-item" href="#">Profile</a></li>
+              <li><a class="dropdown-item" href="#">Accessibility</a></li>
+              <li><a class="dropdown-item" href="#">Privacy and Data</a></li>
+              <li><hr class="dropdown-divider"></li>
+              <li><a class="dropdown-item text-danger" href="#">Log out</a></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- Tabs -->
+  <ul class="nav nav-tabs justify-content-center mt-3" id="viewTabs" role="tablist">
+    <li class="nav-item" role="presentation">
+      <button class="nav-link active" id="grid-tab" data-bs-toggle="tab" data-bs-target="#gridView" type="button" role="tab">
+        <i class="fas fa-th"></i> Grid
+      </button>
+    </li>
+    <li class="nav-item" role="presentation">
+      <button class="nav-link" id="feed-tab" data-bs-toggle="tab" data-bs-target="#feedView" type="button" role="tab">
+        <i class="fas fa-square"></i> Feed
+      </button>
+    </li>
+  </ul>
+
+  <!-- Tab content -->
+  <div class="tab-content mt-3" id="viewTabsContent">
+    <!-- Grid -->
+    <div class="tab-pane fade show active grid-view" id="gridView" role="tabpanel">
+      <div class="container-fluid">
+        <div class="row g-2">
+          <div class="col-4"><div class="image-item"><img src="https://images.unsplash.com/photo-1552053831-71594a27632d?auto=format&fit=crop&w=500&q=80" alt="Happy dog"></div></div>
+          <div class="col-4"><div class="image-item"><img src="https://images.unsplash.com/photo-1529156069898-49953e39b3ac?auto=format&fit=crop&w=500&q=80" alt="Group of friends"></div></div>
+          <div class="col-4"><div class="image-item"><img src="https://images.unsplash.com/photo-1516026672322-bc52d61a55d5?auto=format&fit=crop&w=500&q=80" alt="Croatia coastline"></div></div>
+          <div class="col-4"><div class="image-item"><img src="https://images.unsplash.com/photo-1503023345310-bd7c1de61c7d?auto=format&fit=crop&w=500&q=80" alt="Mountain view"></div></div>
+          <div class="col-4"><div class="image-item"><img src="https://images.unsplash.com/photo-1516912480711-0f0f88eb1d46?auto=format&fit=crop&w=500&q=80" alt="City skyline"></div></div>
+          <div class="col-4"><div class="image-item"><img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=500&q=80" alt="Beach sunset"></div></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Feed -->
+    <div class="tab-pane fade feed-view" id="feedView" role="tabpanel">
+      <div class="post-item">
+        <div class="post-header">
+          <h3 class="post-title">My Crazy dog Spark!</h3>
+          <div class="post-date">04/26</div>
+        </div>
+        <img src="https://images.unsplash.com/photo-1552053831-71594a27632d?auto=format&fit=crop&w=600&q=80" alt="Happy dog" class="post-image w-100">
+        <div class="post-footer">
+          <div class="post-likes">204 Likes</div>
+          <div class="post-description">This is an example caption for Instagram</div>
+        </div>
+      </div>
+
+      <div class="post-item">
+        <div class="post-header">
+          <h3 class="post-title">Amazing city skyline</h3>
+          <div class="post-date">05/01</div>
+        </div>
+        <img src="https://images.unsplash.com/photo-1516912480711-0f0f88eb1d46?auto=format&fit=crop&w=600&q=80" alt="City skyline" class="post-image w-100">
+        <div class="post-footer">
+          <div class="post-likes">432 Likes</div>
+          <div class="post-description">A beautiful view from the top of the skyscrapers.</div>
+        </div>
+      </div>
+
+      <div class="post-item">
+        <div class="post-header">
+          <h3 class="post-title">Sunset at the beach</h3>
+          <div class="post-date">05/03</div>
+        </div>
+        <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=600&q=80" alt="Beach sunset" class="post-image w-100">
+        <div class="post-footer">
+          <div class="post-likes">315 Likes</div>
+          <div class="post-description">Relaxing sunset after a long day at the beach.</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Modal -->
+  <div class="modal fade" id="createPostModal" tabindex="-1">
+    <div class="modal-dialog modal-dialog-centered">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h5 class="modal-title">Create a new post</h5>
+          <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+        </div>
+        <div class="modal-body">
+          <label class="form-label">Caption:</label>
+          <textarea class="form-control caption-input" placeholder="Add the caption of your post here"></textarea>
+          <div class="d-flex gap-2 mt-3">
+            <button class="btn btn-outline-secondary"><i class="fas fa-camera"></i></button>
+            <button class="btn btn-outline-secondary"><i class="fas fa-map-marker-alt"></i></button>
+          </div>
+        </div>
+        <div class="modal-footer">
+          <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+          <button type="button" class="btn-publish">Publish</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.2/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
